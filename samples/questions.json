@@ -1,0 +1,5 @@
+[
+  {"file": "field-guide.txt", "question": "When does Cedar Field Station open to visitors?", "expected": "June 14"},
+  {"file": "field-guide.txt", "question": "How long is the Cedar wetland trail?", "expected": "2.4 kilometers"},
+  {"file": "observatory.txt", "question": "What is the aperture of the Maple Observatory telescope?", "expected": "40-centimeter"}
+]
