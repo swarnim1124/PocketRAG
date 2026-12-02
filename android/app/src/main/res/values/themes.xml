@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PocketRAG" parent="android:style/Theme.Material.NoActionBar" />
+    <style name="Theme.PocketRAG.Start" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#122522</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.PocketRAG</item>
+    </style>
+</resources>
