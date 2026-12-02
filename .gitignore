@@ -1,0 +1,44 @@
+# Environment and private configuration
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+
+# Android and Gradle
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local document and vector storage
+/backend/storage/
+/storage/
+*.sqlite3
+*.sqlite3-*
+*.faiss
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
